@@ -1,0 +1,179 @@
+/* 1. إعدادات الخطوط والصفحة العامة */
+@import url('https://googleapis.com');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Tajawal', sans-serif;
+}
+
+body {
+    background-color: #F1E6DA; /* درجة البيجي الدافئ الدقيقة المأخوذة من صورتك */
+    color: #3D362E; /* لون نصوص داكن متناسق ومستوحى من درجات البيج */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* 2. حاوية الصفحة الرئيسية */
+.container {
+    width: 100%;
+    max-width: 520px;
+    text-align: center;
+    padding: 20px;
+}
+
+/* 3. قسم الهوية والشعار */
+.profile-section {
+    margin-bottom: 35px;
+}
+
+.avatar-wrapper {
+    position: relative;
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 15px;
+}
+
+.profile-avatar {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #FFFFFF;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.verified-badge {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    background-color: #FFFFFF;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.verified-badge i {
+    color: #1DA1F2; /* لون علامة التوثيق الزرقاء */
+    font-size: 20px;
+}
+
+.profile-name {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #2E2822;
+}
+
+.profile-bio {
+    font-size: 14px;
+    color: #70655A;
+    line-height: 1.6;
+    max-width: 85%;
+    margin: 0 auto;
+}
+
+/* 4. حاوية الأزرار وتأثيراتها */
+.links-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px; /* المسافة بين الأزرار */
+}
+
+/* التنسيق المشترك لجميع الأزرار */
+.link-card {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    padding: 16px 20px;
+    border-radius: 16px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+/* تأثير حركي عند مرور الماوس */
+.link-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* أيقونات التطبيقات الرسمية */
+.link-icon {
+    font-size: 26px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+}
+
+/* نصوص الأزرار */
+.link-content {
+    flex-grow: 1;
+    text-align: right;
+    padding-right: 18px;
+}
+
+.link-title {
+    display: block;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+
+.link-subtitle {
+    display: block;
+    font-size: 12px;
+    opacity: 0.85;
+}
+
+/* سهم الانتقال الجانبي */
+.arrow-icon {
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+/* 5. ألوان الهوية الرسمية الحقيقية لكل زر وتطبيق */
+
+/* فيسبوك - الأزرق الرسمي */
+.facebook-link {
+    background-color: #1877F2;
+    color: #FFFFFF;
+}
+
+/* تيك توك - الأسود الداكن */
+.tiktok-link {
+    background-color: #010101;
+    color: #FFFFFF;
+}
+
+/* إنستغرام - التدرج اللوني الرسمي */
+.instagram-link {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    color: #FFFFFF;
+}
+
+/* يوتيوب - الأحمر الرسمي */
+.youtube-link {
+    background-color: #FF0000;
+    color: #FFFFFF;
+}
+
+/* واتساب - الأخضر الرسمي */
+.whatsapp-link {
+    background-color: #25D366;
+    color: #FFFFFF;
+}
+
+/* 6. تذييل الصفحة */
+.page-footer {
+    margin-top: 40px;
+    font-size: 13px;
+    color: #94877A;
+}
